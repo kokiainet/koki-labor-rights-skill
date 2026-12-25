@@ -4,11 +4,48 @@
 
 **By Koki Xu (邓小闲)** · 中文版：[README.md](README.md) · Online: https://kokiai.net/resources/labor-rights-guide/
 
-In December 2026, online reports claimed that 许艺馨 (Xu Yixin), a 22-year-old recent graduate working in 华为财经 (Huawei's finance division), died after a fall a little over three months after joining the company. Her family said her assigned mentor failed to teach her the work, repeatedly disparaged her abilities, and appeared to isolate her, while HR suggested she might not pass probation. These are online reports and accounts from the family, none officially confirmed. Neither the company nor the police have issued a public statement. This guide draws no conclusions about the cause of death or anyone's responsibility.
+This guide is written for early-career employees in mainland China. It systematically covers the identification of workplace bullying, the collection and preservation of evidence, response procedures for typical dispute scenarios, statutory remedial channels, psychological crisis intervention, and criteria for resignation decisions.
 
-This guide has one purpose: to give you practical steps to recognize problems, preserve evidence, assert your rights, and limit harm. It applies to employment relationships in mainland China. For student internships, service arrangements outside an employment relationship, civil servants, and personnel disputes involving public institutions, first establish which rules apply. Timings marked as “recommended” are action milestones, not substitutes for statutory deadlines.
+It applies to employment relationships in mainland China. Student internships, service arrangements outside an employment relationship, and personnel disputes involving civil servants or public institutions are governed by different rules, which should be confirmed first. Timings marked as "recommended" are action milestones and do not substitute for statutory deadlines.
 
-## First: What Can We Learn from Japan and South Korea?
+How to use this guide: complete the self-assessment in Chapter I and begin preserving evidence, then consult the response steps and reference texts for your scenario in Chapter III. When a dispute enters formal proceedings, consult Chapter IV for the competent body and time limits. In a psychological crisis, follow Chapter V first.
+
+## Contents
+
+- [Methodological Basis: Official Frameworks in Japan and South Korea](#methodological-basis-official-frameworks-in-japan-and-south-korea)
+- [I. Identification and Self-Assessment of Workplace Bullying](#i-identification-and-self-assessment-of-workplace-bullying)
+  - [1. Self-Assessment Checklist](#1-self-assessment-checklist)
+  - [2. Legitimate Supervision and Workplace Bullying: A Comparison](#2-legitimate-supervision-and-workplace-bullying-a-comparison)
+  - [3. Identification Criteria: Six Checks](#3-identification-criteria-six-checks)
+- [II. Collection and Preservation of Evidence](#ii-collection-and-preservation-of-evidence)
+  - [1. Legal Boundaries of Audio Recording Evidence](#1-legal-boundaries-of-audio-recording-evidence)
+  - [2. Preservation of Chat Records](#2-preservation-of-chat-records)
+  - [3. Preservation of Email](#3-preservation-of-email)
+  - [4. Attendance, Pay, Social Insurance, and Housing Provident Fund Records](#4-attendance-pay-social-insurance-and-housing-provident-fund-records)
+  - [5. Incident Timeline Template](#5-incident-timeline-template)
+  - [6. Pre-Departure Evidence Checklist and Trade Secret Boundaries](#6-pre-departure-evidence-checklist-and-trade-secret-boundaries)
+- [III. Response Procedures for Typical Scenarios](#iii-response-procedures-for-typical-scenarios)
+  - [Scenario 1: Bullying by a Mentor or Supervisor](#scenario-1-bullying-by-a-mentor-or-supervisor)
+  - [Scenario 2: Excessive Workload, Performance Pressure, and Performance Improvement Plans (PIP)](#scenario-2-excessive-workload-performance-pressure-and-performance-improvement-plans-pip)
+  - [Scenario 3: Forced Resignation and Pressure to Leave](#scenario-3-forced-resignation-and-pressure-to-leave)
+  - [Scenario 4: Termination of the Employment Contract During Probation](#scenario-4-termination-of-the-employment-contract-during-probation)
+  - [Scenario 5: Overtime Pay, Social Insurance, and Housing Provident Fund Disputes](#scenario-5-overtime-pay-social-insurance-and-housing-provident-fund-disputes)
+- [IV. Remedial Channels and Procedural Routes](#iv-remedial-channels-and-procedural-routes)
+  - [1. Labor Security Supervision Complaints](#1-labor-security-supervision-complaints)
+  - [2. Labor and Personnel Dispute Arbitration](#2-labor-and-personnel-dispute-arbitration)
+  - [3. Trade Unions](#3-trade-unions)
+  - [4. Transition to Litigation](#4-transition-to-litigation)
+  - [5. The 12345 Government Services Hotline](#5-the-12345-government-services-hotline)
+  - [6. 12348 Legal Aid Hotline](#6-12348-legal-aid-hotline)
+- [V. Psychological Support and Crisis Intervention](#v-psychological-support-and-crisis-intervention)
+  - [1. Immediate Response to Self-Harm Risk](#1-immediate-response-to-self-harm-risk)
+  - [2. Interrupting Ongoing Strain and Recovery](#2-interrupting-ongoing-strain-and-recovery)
+- [VI. Resignation Decisions and Loss Control](#vi-resignation-decisions-and-loss-control)
+  - [1. Quantified Red Lines for Loss Control](#1-quantified-red-lines-for-loss-control)
+  - [2. Circumstances Requiring Caution Before Resigning Without Another Position](#2-circumstances-requiring-caution-before-resigning-without-another-position)
+  - [3. Departure Procedure Checklist](#3-departure-procedure-checklist)
+
+## Methodological Basis: Official Frameworks in Japan and South Korea
 
 After Japan's economic bubble burst in the 1990s, workplace bullying became a social issue. Young workers in Japan spent nearly 30 years developing ways to protect themselves: forming unions outside their companies, building anonymous job information networks, publicly naming exploitative employers, accumulating precedents through litigation, and eventually pushing for legislation. Starting in 2020, preventing workplace power harassment became a statutory obligation for Japanese employers. South Korea prohibited workplace bullying in its 《劳动标准法》 (Labor Standards Act) in 2019, and its 雇佣劳动部 (Ministry of Employment and Labor) published an assessment manual.
 
@@ -20,14 +57,14 @@ Current Chinese labor law does not provide a separate cause of action specifical
 
 Japanese and South Korean rules cannot serve directly as legal grounds in Chinese labor arbitration. Guidance from 日本厚生劳动省 (Japan's Ministry of Health, Labour and Welfare) explicitly identifies the following as a typical example of power harassment: failing to teach a new graduate necessary knowledge, setting an impossible target, and then severely reprimanding them for failing to meet it. A mentor need not hold a management position. An advantage arising from professional knowledge can also count.
 
-## I. Bullying Self-Assessment: Judge the Behavior First
+## I. Identification and Self-Assessment of Workplace Bullying
 
 Remember these two principles:
 
 - **Having shortcomings and experiencing bullying can both be true.** Being unfamiliar with the work, making mistakes, and progressing slowly are normal for newcomers. None justifies insults, isolation, or deliberate obstacles.
 - **You do not have to prove intent first.** Look at how someone behaves, whether it persists, and its objective consequences. Preserve evidence and seek help first. Guessing motives is exhausting and rarely useful.
 
-### 1. Work Through the Checklist
+### 1. Self-Assessment Checklist
 
 Check the items that match your experience over the past one to three months. For every checked item, add the date, exact words, people present, and evidence reference number.
 
@@ -67,7 +104,7 @@ Check the items that match your experience over the past one to three months. Fo
 
 How to interpret your answers: If you check any one item under “Violating Safety and Personal Boundaries,” or three or more items across different categories that have continued for more than two weeks, begin preserving evidence immediately and stop exhausting yourself with self-blame. The number of checked boxes does not itself prove illegality. A single serious threat, insult, or attack does not need to happen again before you act.
 
-### 2. Normal Guidance Versus Bullying
+### 2. Legitimate Supervision and Workplace Bullying: A Comparison
 
 | Dimension | Normal Work Guidance | Signals to Record and Question |
 |---|---|---|
@@ -83,7 +120,7 @@ An unreasonable demand can be delivered gently. A single instance of stern criti
 
 An official South Korean manual includes a comparison case: a manager repeatedly required revisions to a proposal, causing the employee substantial stress. The authorities found that it did not constitute bullying because the revisions had a clear business necessity. The key question is whether you were given a fair opportunity to complete the work.
 
-### 3. Six Questions to Ask Yourself
+### 3. Identification Criteria: Six Checks
 
 When you cannot tell whether “I am too sensitive” or “the other person has crossed a line,” answer each question in writing:
 
@@ -96,9 +133,9 @@ When you cannot tell whether “I am too sensitive” or “the other person has
 
 If something seems wrong, the recommendation is to email that day: “Please confirm the acceptance criteria, necessary resources, and review date for this task so that I can complete it as required.” Keep the sent message and replies. Whether the person is willing to provide specific standards is itself an answer.
 
-## II. Preserving Evidence: While You Are Still Employed and Your Accounts Still Work
+## II. Collection and Preservation of Evidence
 
-### 1. Legal Boundaries for Audio Recordings
+### 1. Legal Boundaries of Audio Recording Evidence
 
 A recording of a work conversation in which you are present and participating may be admissible evidence. Not informing the other person in advance does not automatically invalidate it. Being present does not guarantee admission either. The adjudicating body will also assess authenticity, relevance, and how it was obtained.
 
@@ -112,7 +149,7 @@ Red lines: Do not record in private spaces such as toilets or changing rooms. Do
 
 Editing can undermine completeness and trigger authenticity disputes. Splicing or altering content can destroy the credibility of the entire body of evidence.
 
-### 2. Saving Chat Records
+### 2. Preservation of Chat Records
 
 Records in 微信 (WeChat), 钉钉 (DingTalk), 飞书 (Feishu/Lark), and 企业微信 (WeCom) can disappear when your account is reclaimed after departure or you change phones. Preserve them in five steps:
 
@@ -124,13 +161,13 @@ Records in 微信 (WeChat), 钉钉 (DingTalk), 飞书 (Feishu/Lark), and 企业�
 
 Do not borrow someone else's account to collect evidence after leaving.
 
-### 3. Copying Yourself on Emails
+### 3. Preservation of Email
 
 - **What you may retain:** Only emails directly related to your own employment relationship, such as your offer letter, electronic employment contract, performance appeals, objections to transfers or pay cuts, leave approvals, dismissal notices, and handover lists.
-- **How to do it:** First check whether company information security rules prohibit forwarding to external domains. Where permitted, copy your personal email and preserve the complete body, attachments, and headers. Retain .eml or .msg files if export is available. Where forwarding is restricted, use either of two alternatives: send a written objection from your personal email to HR's official email address or your supervisor's company address and retain the sent record; or photograph or screen-record purely personal employment-related emails in the work email interface, keeping business secrets elsewhere on the screen out of the recording.
+- **Procedure:** First check whether company information security rules prohibit forwarding to external domains. Where permitted, copy your personal email and preserve the complete body, attachments, and headers. Retain .eml or .msg files if export is available. Where forwarding is restricted, use either of two alternatives: send a written objection from your personal email to HR's official email address or your supervisor's company address and retain the sent record; or photograph or screen-record purely personal employment-related emails in the work email interface, keeping business secrets elsewhere on the screen out of the recording.
 - **Red lines:** Do not forward your entire work mailbox. Never copy emails containing business data, customer information, code, or financial materials to your personal email. That could give the company grounds to allege “serious misconduct.”
 
-### 4. Download Attendance, Pay, Social Insurance, and Housing Provident Fund Records
+### 4. Attendance, Pay, Social Insurance, and Housing Provident Fund Records
 
 Set a fixed day each month, preferably within three days after payday, to download and archive:
 
@@ -142,7 +179,7 @@ Set a fixed day each month, preferably within three days after payday, to downlo
 
 If access to materials is refused, request them in writing and retain the refusal. During dispute proceedings, you may request an order requiring the employer to submit materials in its possession.
 
-### 5. Timeline Template
+### 5. Incident Timeline Template
 
 Create a separate cloud document under your personal account, not in the company's 飞书 or corporate document system. Record only objective facts. Do not write “He is targeting me.” Write “Requested access at 14:00; still not granted at 18:00.”
 
@@ -153,7 +190,7 @@ Create a separate cloud document under your personal account, not in the company
 
 Organize it weekly. A timeline helps you locate evidence but cannot replace original materials by itself.
 
-### 6. Evidence Checklist Before Leaving and Trade Secret Red Lines
+### 6. Pre-Departure Evidence Checklist and Trade Secret Boundaries
 
 Prepare the following before leaving:
 
@@ -168,36 +205,36 @@ Prepare the following before leaving:
 
 **Never take company trade secrets.** These include source code, customer lists, pricing systems, unpublished financial reports, research and development drawings, internal architecture diagrams, and unreleased product plans. Unauthorized copying can result in dismissal without compensation for serious misconduct. In more serious cases, it may constitute suspected criminal infringement of trade secrets, instantly turning you from a rights claimant into a defendant. Preserve only evidence establishing the employment relationship, pay and attendance, performance of duties, and the course of the infringement. If you need to prove work achievements, retain only project names, email subjects, sending times, and workload statistics, with confidential body content obscured or redacted. If you are unsure whether you may copy something, first note the file name, custodian, and creation date, then call 12348 for advice on lawful evidence collection.
 
-## III. Five Scenarios: Act in Order
+## III. Response Procedures for Typical Scenarios
 
 ### Scenario 1: Bullying by a Mentor or Supervisor
 
-**What to Do First**
+**Response Steps**
 
 1. If there is a threat to your physical safety, leave immediately and contact security. If there is an immediate danger, call 110 and preserve the police response record.
 2. Start a timeline that day. Within 24 hours, recap verbal assignments, verbal criticism, and refusals to answer questions in an email or work IM message, putting the lack of standards or access permissions in writing.
 3. Record meetings. While present, stay calm and ask questions such as “Which specific item failed to meet the requirements?” and “What is the standard?” to elicit clear statements.
 4. Gather one to two consecutive weeks of evidence, bypass the person applying pressure, and submit four elements in writing to a supervisor above your direct manager, HRBP, employee relations, or an integrity and compliance channel: facts, evidence, impact, and requests. Specify what you want: a different mentor, supplementary training, a third-party review, or an end to public personal judgments. Request a reply within three working days. If there is no substantive response by the deadline, escalate in writing.
 
-**Copy-and-Paste Scripts**
+**Reference Communication Texts**
 
 > Regarding your feedback this afternoon that my material did not meet the requirements, please list the specific items requiring revision and the acceptance criteria so that I can make the changes accurately. The system query permissions and historical reference documents needed for this project are also still unavailable. Please confirm who will provide them and the expected timing. Once I receive the standards and access permissions, I will submit a revised version according to the agreed milestones.
 
 > Since joining, I have continued to perform my duties and support the team's delivery. Recently, however, I have repeatedly encountered an inability to obtain essential materials, frequent verbal changes to standards, and disparaging comments unrelated to the work. I have organized the complete communication records chronologically. To protect project progress, I formally request a meeting with you and ask that we consider changing my mentor or reporting line.
 
-**Who to Contact and Deadlines**
+**Competent Bodies and Time Limits**
 
 Contact a supervisor above your direct manager, HRBP, or the company 工会 (trade union). If the company shields the conduct or delays action, call 12351 for external union support. Depending on their nature, insults, threats, and violence may require police involvement or civil remedies. The recommendation is to send a written recap within 24 hours of an incident. Allow three to five working days for feedback on an internal complaint. The limitation period for labor arbitration is one year; the general limitation period for a civil claim involving personality rights is three years.
 
 Note: The label “bullying” may not correspond to a standalone labor arbitration claim. Identify the specific dispute, such as unpaid wages, unlawful termination, or harm suffered.
 
-### Scenario 2: Unjustified Extra Work, Performance Pressure, or Placement on a PIP
+### Scenario 2: Excessive Workload, Performance Pressure, and Performance Improvement Plans (PIP)
 
-**Key Legal Points**
+**Key Legal Bases**
 
 A PIP (performance improvement plan) does not make a dismissal lawful. To terminate employment for inability to perform the job under Article 40(2) of 《劳动合同法》 (Labor Contract Law), the employer must meet all of these conditions: a lawful appraisal system and objective evidence establishing inability to perform; training or reassignment; continued inability to perform after that training or reassignment; and 30 days' written notice or one additional month's salary in lieu, together with statutory economic compensation, N. If any requirement is missing, the termination is unlawful and damages of 2N apply. In judicial practice, dismissal based solely on a single low performance rating, ranking last, or PIP targets that are clearly impossible is generally considered unlawful.
 
-**What to Do First**
+**Response Steps**
 
 1. Establish priorities in writing before accepting additional work. List existing tasks, deadlines, estimated hours, and missing resources, then email your supervisor requesting written confirmation of priorities. Do not argue back verbally or silently take everything on.
 2. On receiving a low rating or PIP, check whether the employee handbook and performance rules were made available and whether the targets were communicated in advance. Request specific deductions and their objective factual basis in writing.
@@ -205,26 +242,26 @@ A PIP (performance improvement plan) does not make a dismissal lawful. To termin
 4. Avoid traps when signing. Never sign an acknowledgment saying “I accept that I failed the appraisal” or “I admit that I am unable to perform the job.” If you must acknowledge receipt, write beside your signature: “Receipt acknowledged only. I reserve my objections to the appraisal conclusion and the reasonableness of the improvement targets.” Photograph it immediately. If you cannot add a note, send a follow-up email that day.
 5. During the PIP, send a structured weekly work report and retain delivery records. Ask in writing what training and resources the company will provide. Continue working in accordance with reasonable requirements. Do not respond to the dispute by disappearing or refusing all tasks.
 
-**Copy-and-Paste Scripts**
+**Reference Communication Texts**
 
 > I have received the additional tasks A and B. I am already responsible for projects C and D, which are due this Friday. Based on a normal eight-hour working day, I cannot complete all four within the available time. Please confirm their order of priority in writing, including which deadlines may be extended or where additional staffing can be arranged. I will proceed immediately in the order you specify.
 
 > I have received the performance assessment and improvement plan. Some earlier delivery discrepancies were related to repeated verbal changes in requirements and insufficient upstream support. Some targets in this plan also lack measurable standards and exceed a reasonable workload for one person. I reserve my objections to the assessment conclusion and the plan's targets. Please specify in writing the professional training or resource support the company will provide. I will actively cooperate with improvement under reasonable standards within my control.
 
-**Who to Contact and Deadlines**
+**Competent Bodies and Time Limits**
 
 Contact a supervisor above your direct manager, the performance appeal committee or HRBP, and the company 工会. Follow the employee handbook's internal appeal deadline, commonly five to 15 working days after receiving the result, subject to company rules. The limitation period for labor arbitration over withheld wages, improper pay cuts, or unlawful termination is one year.
 
-### Scenario 3: Being Forced or Pressured to Leave
+### Scenario 3: Forced Resignation and Pressure to Leave
 
-**Key Legal Points**
+**Key Legal Bases**
 
 - Do not voluntarily sign a “voluntary resignation.” Do not submit a resignation application yourself through OA, 飞书, or 钉钉, or select “resignation for personal reasons.” Voluntary resignation usually means losing economic compensation and makes you ineligible for unemployment insurance benefits.
 - If the company proposes termination by mutual agreement, the statutory minimum is economic compensation of N under Articles 36, 46, and 47 of 《劳动合同法》. Each full year of service earns one month's salary. Six months or more but less than one year counts as one year. Less than six months earns half a month's salary. Where monthly salary exceeds three times the local average monthly employee wage for the preceding year, the calculation is capped at three times that average, with a maximum of 12 years counted. The extra month in the commonly discussed “N+1” is a negotiating point, not a mandatory statutory component of termination by mutual agreement.
 - Damages for unlawful termination are 2N under Article 87. You may request continued performance of the employment contract. If you do not request continued performance, or the contract can no longer be performed, claim 2N. N and 2N are generally not both payable for the same termination.
 - A termination agreement should specify: that the employer proposed termination and both parties agreed; whether compensation is before or after tax; payment date and receiving account; settlement amounts for unused annual leave, overtime, and commissions; breach provisions; and when the employment separation certificate will be issued. If you see a catch-all clause stating “Neither party has any further dispute,” make sure all outstanding amounts are included before signing.
 
-**What to Do First**
+**Response Steps**
 
 1. Record the meeting. If HR or a supervisor unexpectedly invites you to “talk about your future plans,” start recording before entering and remain calm.
 2. Do not commit or sign immediately. Ask for the proposal by email or in print and take 24 to 48 hours to review the figures calmly.
@@ -233,51 +270,51 @@ Contact a supervisor above your direct manager, the performance appeal committee
 5. If an agreement is reached, check the terms, have both parties sign and apply the company seal, and take an original copy immediately. If no agreement is reached, continue normal attendance and wait for a written termination notice bearing the company's official seal, then promptly apply for arbitration seeking 2N.
 6. If considering termination under Article 38 because of unpaid wages or failure to make lawful 社保 contributions, first call 12348 with your evidence to ask about the notice's contents and method of service. Do not casually describe it as resignation for personal reasons.
 
-**Copy-and-Paste Scripts**
+**Reference Communication Texts**
 
 > I have no plans to resign voluntarily and have continued to perform my duties normally. If the company decides to end our employment relationship, please clarify whether this is a company-proposed termination by mutual agreement or a unilateral termination, and send me the written proposal and compensation breakdown. I need to take the terms away for careful review and cannot sign on the spot today.
 
 > This morning, my work account was disabled and my workstation computer was taken back, making it objectively impossible for me to continue handling work. I remain willing to perform my employment contract and arrived on time today, ready to work. Please notify me in writing of my subsequent work arrangements before the end of today, or lawfully issue a written termination notice bearing the company's official seal.
 
-**Who to Contact and Deadlines**
+**Competent Bodies and Time Limits**
 
 Contact HR or a responsible manager with authority to sign, and the 工会. If unsure about an agreement, have the draft ready when calling 12348. For refusal to issue an employment separation certificate or unpaid wages, contact 劳动监察 (labor inspection) through 12333. Take compensation disputes to 劳动仲裁. Allow at least 24 to 48 hours to review an agreement. The arbitration limitation period is one year. Do not assume prolonged negotiations guarantee an indefinite extension. The company must issue the employment separation certificate on the termination date and complete personnel file and 社保 transfers within 15 days.
 
-### Scenario 4: Dismissal During Probation
+### Scenario 4: Termination of the Employment Contract During Probation
 
-**Key Legal Points**
+**Key Legal Bases**
 
 - Termination during probation requires proof that you fail to meet the hiring conditions under Articles 39(1) and 21 of 《劳动合同法》. The company must establish three things: specific, measurable hiring conditions were communicated in writing before you joined or when the contract was signed; objective evidence shows you failed to meet those conditions during probation; and written notice explaining the reasons was served before probation expired. “The mentor's subjective feedback was poor,” “You did not pass the confirmation assessment,” and “You are not a cultural fit” all constitute unlawful termination, with damages of 2N. For service of less than six months, N is half a month's salary and 2N is one month's salary. At six months, N is one month's salary and 2N is two months' salary.
 - Probation pay red lines, under Article 20 and Article 15 of 《实施条例》 (Implementing Regulations): pay must not be below 80% of the lowest salary band for the same role at the employer, or 80% of the salary agreed in the employment contract, and must not fall below the local minimum wage. If a higher amount was agreed, it cannot be reduced unilaterally.
 - Probation length red lines, under Articles 19 and 83: for a contract of at least three months but less than one year, probation cannot exceed one month. For a contract of at least one year but less than three years, it cannot exceed two months. For a contract of at least three years or an open-ended contract, it cannot exceed six months. The same employer may agree on probation only once. Contracts shorter than three months, or contracts for completion of a specific task, cannot include probation. Where an unlawfully extended probation period has already been served, compensation is payable at the post-probation salary rate.
 - If employment continues after probation expires, delayed approval cannot extend probation indefinitely. If the company waits until after the last day of probation to issue the termination notice, it loses the right to rely on “failure to meet hiring conditions during probation.”
 
-**What to Do First**
+**Response Steps**
 
 1. Check three concrete points in your contract: whether probation exceeds the permitted length; whether probation pay falls below the 80% threshold or the minimum wage; and whether you signed a specific, measurable 《录用条件确认书》 (Acknowledgment of Hiring Conditions) when joining.
 2. Record the entire probation confirmation meeting. Ask: “Which specific hiring condition confirmed when I joined have I failed to meet?” and “What is the objective evidence?”
 3. Hold firm against resigning voluntarily. If HR says, “Resign yourself so your next background check looks better,” do not fall for it. Request a written 《解除劳动合同通知书》 (Notice of Termination of Employment Contract) bearing the official company seal and stating the reasons.
 4. Assemble your evidence for negotiation or arbitration: onboarding materials, work achievements, attendance, salary bank statements, and recordings. First seek settlement based on 2N or negotiated compensation. If negotiations fail, file the case directly.
 
-**Copy-and-Paste Scripts**
+**Reference Communication Texts**
 
 > During probation, I have attended work normally and completed deliverables in accordance with my duties. I will not sign a voluntary resignation application. If the company decides to terminate the contract for failure to meet hiring conditions, please issue a written termination notice bearing the official company seal under 《劳动合同法》 (Labor Contract Law), specifying exactly which measurable hiring condition confirmed in writing when I joined I have failed to meet. Please also provide a written breakdown of outstanding wages, unused annual leave, and other statutory payments.
 
 > Under 《劳动合同法实施条例》 (Implementing Regulations of the Labor Contract Law), an employment separation certificate may state only the contract term, termination date, position, and length of service. It must not contain negative evaluations. I respect the legal process. Please complete the written formalities through the normal procedure for unilateral termination by the company, or company-proposed termination by mutual agreement with statutory compensation.
 
-**Who to Contact and Deadlines**
+**Competent Bodies and Time Limits**
 
 First ask HR for the reasons. For excessive probation, pay below the 80% threshold or minimum wage, or missing 社保 contributions, contact 劳动监察 through 12333. To claim 2N or compensation for unlawful probation, apply for 劳动仲裁. Check whether the termination notice was served before probation expired. Apply for arbitration within one year of receiving the dismissal decision.
 
-### Scenario 5: Overtime Pay, Social Insurance, and Housing Provident Fund Problems
+### Scenario 5: Overtime Pay, Social Insurance, and Housing Provident Fund Disputes
 
-**Key Legal Points**
+**Key Legal Bases**
 
 - Overtime pay under Article 44 of 《劳动法》 (Labor Law): at least 150% for extended hours on working days; at least 200% for work on rest days if compensatory leave cannot be arranged; and at least 300% for work on statutory holidays, which cannot be replaced solely with compensatory leave. The monthly paid-day divisor is 21.75. Determine the calculation base under applicable rules, subject to local requirements. For 综合计算工时 (comprehensive working hours) and 不定时工作制 (irregular working hours), check approvals and covered positions, and verify the rules separately.
 - 社保 and 公积金 complaints go through entirely different channels. 社保 falls under the respective responsibilities of local 人社 (human resources and social security departments), 社保经办机构 (social insurance agencies), or 税务部门 (tax authorities). Many places nationwide have transferred social insurance contribution collection to tax authorities. Responsibility for accepting complaints about arrears and contribution base shortfalls varies locally. First call 12333 and 12366 to confirm, and follow local rules. In most areas, 劳动仲裁 does not accept claims seeking only payment of missing 社保 contributions. Use administrative recovery channels.
 - 公积金 falls under the local 住房公积金管理中心 (Housing Provident Fund Management Center), usually reached through 12329. Where the hotline has merged into another service, follow local arrangements. It does not fall under 人社, tax authorities, or 劳动仲裁.
 
-**What to Do First**
+**Response Steps**
 
 1. Prepare an itemized breakdown within seven days. For overtime: month, date, start and end times, work performed, person giving instructions, and amount already paid. For 社保 and 公积金: missing months, contribution bases, and shortfalls. Compare bank statements, tax details, and contribution records side by side.
 2. Assess when to speak up. If you fear retaliation while employed, first preserve evidence quietly and pursue the amounts together once you decide to leave or finish the handover.
@@ -285,32 +322,32 @@ First ask HR for the reasons. For excessive probation, pay below the 80% thresho
 4. Use the correct channel. Apply for 劳动仲裁 for overtime pay. For unpaid wages where the facts are undisputed, you may first complain to 劳动监察. Submit a complaint under your real name to 社保稽核 (social insurance inspection) or the tax authorities for missing 社保 contributions. Submit 公积金 arrears to the 公积金中心 (Housing Provident Fund Center). Start with preliminary evidence such as overtime instructions, actual work outputs, and attendance. If the employer holds the records, explicitly request their production during arbitration.
 5. Carefully assess “forced resignation.” If the company has persistently failed to contribute to 社保 or maliciously withheld wages, consider whether to mail a 《被迫解除劳动合同通知书》 (Notice of Compelled Termination of Employment Contract) under Article 38 and claim N. Local approaches differ on whether 社保 underpayment based on the minimum contribution base triggers Article 38. Some areas support it only where no contributions were made at all; others require a prior demand for correction. Follow local rules and consult 12348 before sending the notice.
 
-**Copy-and-Paste Scripts**
+**Reference Communication Texts**
 
 > Due to this month's project launch arrangements, I worked X hours of overtime on weekday evenings and X hours on Saturdays at your request. The corresponding work outputs have all been submitted by email. Please help approve these overtime records in the attendance system and confirm subsequent compensatory leave arrangements. If business demands prevent compensatory leave, please calculate overtime pay at the statutory rates together with this month's salary.
 
 > I have checked my personal 社保 contribution details and 公积金 records and found that the currently declared contribution bases are significantly below my actual average monthly salary for the previous year. National rules require truthful declaration and payment. Please have HR verify the shortfall and reply in writing with a plan for back payments and contribution base adjustments.
 
-**Who to Contact and Deadlines**
+**Competent Bodies and Time Limits**
 
 For overtime pay, contact 劳动仲裁委 (Labor Arbitration Commission). For clear wage arrears, you may first call 12333. For missing or insufficient 社保 contributions, contact 人社 social insurance inspection or 劳动监察 through 12333, or tax authorities through 12366. For 公积金, contact the 公积金中心 through 12329. If departments pass responsibility around, call 12345 and request referral.
 
 Claims for unpaid labor remuneration, including overtime pay, are not subject to the one-year arbitration limitation period while the employment relationship continues. Apply within one year after it ends. Some areas apply additional discretionary approaches to how many years of pre-departure overtime pay are protected, subject to local rules. The limitation period for labor inspection complaints is two years from the end of the unlawful conduct. Local approaches to recovery periods for 社保 and 公积金 vary. Earlier evidence collection and complaints improve the likelihood of success.
 
-## IV. Existing Channels in China: How to Access Them and What They Can Do
+## IV. Remedial Channels and Procedural Routes
 
 Using the wrong channel can waste months. Match your problem to the appropriate route.
 
-### 1. Labor Inspection Complaints
+### 1. Labor Security Supervision Complaints
 
-- **Where to call or go:** Call 12333 to identify the competent office. Submit in person to the 劳动保障监察机构 (labor and social security inspection body) of the district or county 人社局 (Human Resources and Social Security Bureau) where you work. In some areas it is called 劳动监察大队 (Labor Inspection Brigade). Online, use the local 人社 government service website, or search 微信 for “全国根治欠薪线索反映平台” (National Platform for Reporting Wage Arrears) to report unpaid wages.
-- **What to bring:** Your original ID card and a copy. A written complaint stating the company's exact full legal name, Unified Social Credit Code, actual office address, responsible person's phone number, unlawful conduct, and specific requests. Copies of your employment contract, salary bank statements, attendance records, and similar evidence. Identify the specific employing entity rather than only the group brand.
-- **What you can obtain:** Administrative enforcement at no cost. For unpaid wages, pay below the minimum wage, unlawful working hours, failure to sign a written contract, withholding an ID card, or refusal to issue an employment separation certificate, inspectors may issue a 《限期改正指令书》 (Order to Correct Within a Specified Period). Failure to comply may result in administrative fines. Processing is usually faster than arbitration.
-- **Limits and deadlines:** This channel handles administrative violations where the facts are clear. Inspectors cannot adjudicate 2N damages for unlawful termination, N economic compensation, performance or year-end bonus disputes, or disagreements over whether an employment relationship exists. Those go to 劳动仲裁. Simply asking for a finding that “the manager had a terrible attitude” is unlikely to establish a clear inspection matter. Request a registration number and acknowledgment of receipt when submitting. Inspection generally follows the rule that unlawful conduct must be discovered, reported, or complained about within two years. For continuous or continuing conduct, the period runs from when it ends. Investigations generally take 60 working days after a case is opened; complex cases may lawfully be extended by 30 working days.
+- **How to Access:** Call 12333 to identify the competent office. Submit in person to the 劳动保障监察机构 (labor and social security inspection body) of the district or county 人社局 (Human Resources and Social Security Bureau) where you work. In some areas it is called 劳动监察大队 (Labor Inspection Brigade). Online, use the local 人社 government service website, or search 微信 for “全国根治欠薪线索反映平台” (National Platform for Reporting Wage Arrears) to report unpaid wages.
+- **Required Materials:** Your original ID card and a copy. A written complaint stating the company's exact full legal name, Unified Social Credit Code, actual office address, responsible person's phone number, unlawful conduct, and specific requests. Copies of your employment contract, salary bank statements, attendance records, and similar evidence. Identify the specific employing entity rather than only the group brand.
+- **Authority and Available Relief:** Administrative enforcement at no cost. For unpaid wages, pay below the minimum wage, unlawful working hours, failure to sign a written contract, withholding an ID card, or refusal to issue an employment separation certificate, inspectors may issue a 《限期改正指令书》 (Order to Correct Within a Specified Period). Failure to comply may result in administrative fines. Processing is usually faster than arbitration.
+- **Scope and Time Limits:** This channel handles administrative violations where the facts are clear. Inspectors cannot adjudicate 2N damages for unlawful termination, N economic compensation, performance or year-end bonus disputes, or disagreements over whether an employment relationship exists. Those go to 劳动仲裁. Simply asking for a finding that “the manager had a terrible attitude” is unlikely to establish a clear inspection matter. Request a registration number and acknowledgment of receipt when submitting. Inspection generally follows the rule that unlawful conduct must be discovered, reported, or complained about within two years. For continuous or continuing conduct, the period runs from when it ends. Investigations generally take 60 working days after a case is opened; complex cases may lawfully be extended by 30 working days.
 
-### 2. Labor Arbitration
+### 2. Labor and Personnel Dispute Arbitration
 
-- **Where to go:** The 劳动人事争议仲裁委员会 (Labor and Personnel Dispute Arbitration Commission) where the employment contract is performed, meaning your actual workplace, or where the employer is located, meaning its registered location. If the parties apply separately in different places, the place of contract performance has jurisdiction. Many cities support online preliminary applications through local “劳动仲裁” (“Labor Arbitration”) or “微仲裁” (“Micro-Arbitration”) 微信 mini programs or 人社 websites, subject to local arrangements.
+- **Competent Institution:** The 劳动人事争议仲裁委员会 (Labor and Personnel Dispute Arbitration Commission) where the employment contract is performed, meaning your actual workplace, or where the employer is located, meaning its registered location. If the parties apply separately in different places, the place of contract performance has jurisdiction. Many cities support online preliminary applications through local “劳动仲裁” (“Labor Arbitration”) or “微仲裁” (“Micro-Arbitration”) 微信 mini programs or 人社 websites, subject to local arrangements.
 - **Core rules:** Free of charge under Article 53 of 《劳动争议调解仲裁法》 (Labor Dispute Mediation and Arbitration Law). The limitation period is one year from when you knew or should have known your rights were infringed. Claims for unpaid labor remuneration during an ongoing employment relationship are not subject to the one-year limit, but must be brought within one year after the relationship ends. Arbitration is a prerequisite: most labor disputes cannot go directly to court. If dissatisfied with an award, you may sue within 15 days of receiving it. For 一裁终局 (final arbitration award) cases, an employee may still sue within 15 days, while the employer may only apply to an 中级法院 (intermediate people's court) to set aside the award within 30 days.
 - **Materials checklist:**
   - [ ] Arbitration application: both parties' information, specific claims, facts and reasons, and formulas for calculating amounts. Sign it personally by hand. Copy requirements depend on local rules, usually two to three copies in total.
@@ -320,42 +357,42 @@ Using the wrong channel can waste months. Match your problem to the appropriate 
   - [ ] Calculation sheet listing unpaid wages, overtime, N, or 2N separately.
   - [ ] Evidence index and copies, numbered by page and bound. Attach transcripts for recordings. Bring all originals and the phone containing the original recordings to the hearing.
   - [ ] Confirmation of address for service. If appointing a representative, include authorization documents.
-- **What you can obtain:** An enforceable mediation statement or arbitral award. Claims can cover 2N, N, overtime, double wages for failure to sign a written employment contract, payment for unused annual leave, and issuance of an employment separation certificate. If payment is refused after the document takes legal effect, apply directly to a court for enforcement.
-- **Limits:** The statutory adjudication period is 45 days, extendable by 15 days for complex cases. In major cities, high caseloads and limited staffing mean filing to award often takes two to six months, depending on local scheduling. Arbitration will not automatically calculate all your losses. Before applying, match each claim to its amount, calculation, and evidence. Respond to notices requesting corrections or additional materials within the deadline. Formally asserting your rights or requesting relief from a competent department may interrupt the limitation period. Keep proof of service and registration. Do not assume that a telephone inquiry alone interrupts the period.
+- **Authority and Available Relief:** An enforceable mediation statement or arbitral award. Claims can cover 2N, N, overtime, double wages for failure to sign a written employment contract, payment for unused annual leave, and issuance of an employment separation certificate. If payment is refused after the document takes legal effect, apply directly to a court for enforcement.
+- **Scope Limitations:** The statutory adjudication period is 45 days, extendable by 15 days for complex cases. In major cities, high caseloads and limited staffing mean filing to award often takes two to six months, depending on local scheduling. Arbitration will not automatically calculate all your losses. Before applying, match each claim to its amount, calculation, and evidence. Respond to notices requesting corrections or additional materials within the deadline. Formally asserting your rights or requesting relief from a competent department may interrupt the limitation period. Keep proof of service and registration. Do not assume that a telephone inquiry alone interrupts the period.
 
 ### 3. Trade Unions
 
-- **Where to call or go:** First check whether your employer has a 工会 (trade union). If none exists or the internal union does not act, call 全国总工会 (All-China Federation of Trade Unions) employee service hotline 12351, or seek help through the “职工之家” (“Workers' Home”) app or a local 总工会职工服务中心 (Federation of Trade Unions Employee Service Center).
-- **What to bring:** A one-page factual summary, key evidence, and internal complaints already submitted. Make a specific request: “Please help coordinate,” “Please provide labor law advice,” or “Please explain the eligibility requirements for legal aid.”
-- **What you can obtain:** Coordination and mediation by a higher-level 工会, and a 《工会劳动法律监督提示函》 (Trade Union Labor Law Supervision Advisory Letter) or 《意见书》 (Opinion Letter) sent to the employer. Some areas provide free legal advice, hardship assistance, and free representation for eligible applicants, subject to local 总工会 rules. Where an employer has a 工会, failure to notify it before unilateral termination, without correcting the procedure before litigation, can provide additional grounds supporting a finding of unlawful termination under Article 43 of 《劳动合同法》.
-- **Limits:** 工会 have no power to impose administrative fines or compel enforcement. Internal unions in some private companies have limited independence. On the day you first make contact, record the reference number, case handler, and expected response time.
+- **How to Access:** First check whether your employer has a 工会 (trade union). If none exists or the internal union does not act, call 全国总工会 (All-China Federation of Trade Unions) employee service hotline 12351, or seek help through the “职工之家” (“Workers' Home”) app or a local 总工会职工服务中心 (Federation of Trade Unions Employee Service Center).
+- **Required Materials:** A one-page factual summary, key evidence, and internal complaints already submitted. Make a specific request: “Please help coordinate,” “Please provide labor law advice,” or “Please explain the eligibility requirements for legal aid.”
+- **Authority and Available Relief:** Coordination and mediation by a higher-level 工会, and a 《工会劳动法律监督提示函》 (Trade Union Labor Law Supervision Advisory Letter) or 《意见书》 (Opinion Letter) sent to the employer. Some areas provide free legal advice, hardship assistance, and free representation for eligible applicants, subject to local 总工会 rules. Where an employer has a 工会, failure to notify it before unilateral termination, without correcting the procedure before litigation, can provide additional grounds supporting a finding of unlawful termination under Article 43 of 《劳动合同法》.
+- **Scope Limitations:** 工会 have no power to impose administrative fines or compel enforcement. Internal unions in some private companies have limited independence. On the day you first make contact, record the reference number, case handler, and expected response time.
 
-### 4. Moving from Arbitration to Court
+### 4. Transition to Litigation
 
-- **Where to go:** Within 15 days of receiving the arbitral award, file with the 基层人民法院 (basic-level people's court) where the employment contract is performed or where the employer is located. Online filing is available through the 微信 mini program “人民法院在线服务” (People's Courts Online Services). If the 仲裁委 (arbitration commission) fails to accept the case within the prescribed period or issues a 《不予受理通知书》 (Notice of Non-Acceptance), you may sue directly using the relevant document. Call 12368 to confirm filing procedures.
-- **What to bring:** A civil statement of claim. The original arbitral award or Notice of Non-Acceptance, with proof of when it was served, such as the envelope, acknowledgment of service, or electronic service screenshot, to show that the 15-day deadline has not expired. A copy of your ID card, company registration information, evidence index, and evidence copies.
-- **What you can obtain:** A final, legally effective judgment. Fees are very low: the acceptance fee for a labor dispute is RMB 10 per case, reduced to RMB 5 under the summary procedure, generally payable by the losing party. If payment is refused after the judgment takes effect, seek court enforcement, including freezing corporate accounts, deducting bank deposits, and placement on the list restricting high consumption. The general time limit for applying for enforcement is two years.
-- **Limits:** Proceedings take time. The first-instance time limit is three months under the summary procedure and six months under the ordinary procedure; the second-instance period is three months. Read the notice of remedies at the end of the award. Do not mistake 15 days for 15 working days.
+- **Competent Institution:** Within 15 days of receiving the arbitral award, file with the 基层人民法院 (basic-level people's court) where the employment contract is performed or where the employer is located. Online filing is available through the 微信 mini program “人民法院在线服务” (People's Courts Online Services). If the 仲裁委 (arbitration commission) fails to accept the case within the prescribed period or issues a 《不予受理通知书》 (Notice of Non-Acceptance), you may sue directly using the relevant document. Call 12368 to confirm filing procedures.
+- **Required Materials:** A civil statement of claim. The original arbitral award or Notice of Non-Acceptance, with proof of when it was served, such as the envelope, acknowledgment of service, or electronic service screenshot, to show that the 15-day deadline has not expired. A copy of your ID card, company registration information, evidence index, and evidence copies.
+- **Authority and Available Relief:** A final, legally effective judgment. Fees are very low: the acceptance fee for a labor dispute is RMB 10 per case, reduced to RMB 5 under the summary procedure, generally payable by the losing party. If payment is refused after the judgment takes effect, seek court enforcement, including freezing corporate accounts, deducting bank deposits, and placement on the list restricting high consumption. The general time limit for applying for enforcement is two years.
+- **Scope Limitations:** Proceedings take time. The first-instance time limit is three months under the summary procedure and six months under the ordinary procedure; the second-instance period is three months. Read the notice of remedies at the end of the award. Do not mistake 15 days for 15 working days.
 
-### 5. 12345 Citizen Hotline
+### 5. The 12345 Government Services Hotline
 
-- **Where to call:** Dial 12345 locally, or add the area code when calling from elsewhere. You may also submit a written service request with images through local government mini programs or 微信 official accounts.
-- **What to provide:** The company's exact full name, actual office address, specific problem, departments already contacted and what remains unresolved, your name, and a callback number. Request referral to the competent department and obtain a service request number.
-- **What you can obtain:** Government oversight and routing. Requests are assigned to district 人社局, 劳动监察, 社保, tax authorities, or 公积金中心, with deadlines and callback performance requirements, generally five to 15 working days, subject to local rules. This is particularly useful when departments pass responsibility around, phone lines remain busy, or explanations are unclear.
-- **Limits:** 12345 itself has no enforcement or adjudicative power. It cannot directly order compensation or replace an arbitration filing. If no reply arrives by the deadline, follow up using the original request number.
+- **How to Access:** Dial 12345 locally, or add the area code when calling from elsewhere. You may also submit a written service request with images through local government mini programs or 微信 official accounts.
+- **Required Materials:** The company's exact full name, actual office address, specific problem, departments already contacted and what remains unresolved, your name, and a callback number. Request referral to the competent department and obtain a service request number.
+- **Authority and Available Relief:** Government oversight and routing. Requests are assigned to district 人社局, 劳动监察, 社保, tax authorities, or 公积金中心, with deadlines and callback performance requirements, generally five to 15 working days, subject to local rules. This is particularly useful when departments pass responsibility around, phone lines remain busy, or explanations are unclear.
+- **Scope Limitations:** 12345 itself has no enforcement or adjudicative power. It cannot directly order compensation or replace an arbitration filing. If no reply arrives by the deadline, follow up using the original request number.
 
 ### 6. 12348 Legal Aid Hotline
 
-- **Where to call or go:** Dial 12348 or consult online through “12348中国法网” (12348 China Legal Services Network). To apply for free in-person representation, visit the 公共法律服务中心 (Public Legal Services Center) counter of the district or county 司法局 (Justice Bureau).
-- **What to prepare:** Before calling, write down four points: when you joined, how your monthly pay is structured, the disputed facts, and the current procedural stage. Have your timeline, contract, pay records, termination notice, or draft agreement ready. Ask directly: “What specific claims should I make? What is the latest deadline? Which rights would I waive by signing this document? Can I apply for legal aid, and what additional materials are required?”
-- **What you can obtain:** Free preliminary advice from a duty lawyer, checks of compensation calculation bases, identification of agreement traps, and clarification of jurisdiction and limitation periods. Eligible applicants may receive a government-appointed lawyer at no charge. Migrant workers seeking payment of labor remuneration or work injury compensation are exempt from verification of financial hardship under Article 42 of 《法律援助法》 (Legal Aid Law). Financial hardship criteria for other cases depend on local rules.
-- **Limits:** Individual consultations are time-limited and cannot provide page-by-page revisions of lengthy agreements. A telephone consultation does not establish a lawyer-client representation relationship. Most white-collar workers with disputes other than wage arrears exceed the financial hardship threshold. For substantial or complex cases, the recommendation is to pay for a consultation with a locally practicing labor lawyer.
+- **How to Access:** Dial 12348 or consult online through “12348中国法网” (12348 China Legal Services Network). To apply for free in-person representation, visit the 公共法律服务中心 (Public Legal Services Center) counter of the district or county 司法局 (Justice Bureau).
+- **Required Materials:** Before calling, write down four points: when you joined, how your monthly pay is structured, the disputed facts, and the current procedural stage. Have your timeline, contract, pay records, termination notice, or draft agreement ready. Ask directly: “What specific claims should I make? What is the latest deadline? Which rights would I waive by signing this document? Can I apply for legal aid, and what additional materials are required?”
+- **Authority and Available Relief:** Free preliminary advice from a duty lawyer, checks of compensation calculation bases, identification of agreement traps, and clarification of jurisdiction and limitation periods. Eligible applicants may receive a government-appointed lawyer at no charge. Migrant workers seeking payment of labor remuneration or work injury compensation are exempt from verification of financial hardship under Article 42 of 《法律援助法》 (Legal Aid Law). Financial hardship criteria for other cases depend on local rules.
+- **Scope Limitations:** Individual consultations are time-limited and cannot provide page-by-page revisions of lengthy agreements. A telephone consultation does not establish a lawyer-client representation relationship. Most white-collar workers with disputes other than wage arrears exceed the financial hardship threshold. For substantial or complex cases, the recommendation is to pay for a consultation with a locally practicing labor lawyer.
 
-## V. Psychological Self-Help: Make Sure You Are Safe Today
+## V. Psychological Support and Crisis Intervention
 
 The most dangerous harm from workplace bullying is cognitive narrowing. After prolonged criticism and isolation, people can mistakenly believe that this job is their entire world and that failing probation means their life is over. Protect your life and sleep first, then address your rights.
 
-### 1. If You Have Thoughts of Self-Harm, Contact Someone Now
+### 1. Immediate Response to Self-Harm Risk
 
 The national psychological assistance hotline, 12356, became available nationwide on May 1, 2025. Service hours depend on the latest local announcements. Do not assume that 24-hour answering is guaranteed nationwide.
 
@@ -368,19 +405,19 @@ If you have thoughts of self-harm, take these four steps immediately. Do not ski
 
 If one hotline does not connect, immediately call 120 or 110, or ask someone nearby to take you to emergency care.
 
-### 2. Even Without Immediate Danger, Stop the Ongoing Strain
+### 2. Interrupting Ongoing Strain and Recovery
 
-- **Leave the conflict that day.** Send: “I am feeling physically unwell and request that we pause this conversation. I will follow the company's leave procedures and communicate in writing afterward.” Go somewhere quiet and safe. If you are being humiliated face-to-face and your heart is racing or your hands are shaking, get up, go to the restroom, run cold water over your wrists, and walk downstairs for 10 minutes to physically interrupt the source of distress. If you cannot cope, use sick leave or annual leave to disconnect and rest for one to three days.
-- **Protect your sleep tonight.** Turn off nonessential work notifications, keep a fixed waking time, do not use alcohol to induce sleep, and do not increase medication doses yourself. If, for three consecutive days, you take more than an hour to fall asleep, wake too early, or wake in fright during the night, book an outpatient appointment with 精神心理科 (psychiatry and psychological medicine) or 睡眠医学科 (sleep medicine). Turn off work app pop-ups one hour before bed and charge your phone out of reach.
-- **Check your perception against reality within 24 hours.** Show a trusted person outside the company or a professional the exact words, tasks, and standards. Ask: “Is this requirement clear? What facts support this assessment?” Closed teams can easily create a distorted consensus. An outside reference point helps recalibrate your self-perception.
-- **Separate judgments from facts.** Draw two columns on paper. On the left, write what a particular person at a particular company says about you. On the right, write objective facts that remain true outside that company: your educational background, problems you have solved independently, skills you possess, and family and friends who care about you. “This report contains three errors” does not imply “I have no value.” An employment contract is simply a commercial agreement exchanging work for monthly pay. One company's probation label has no authority to define your entire life.
-- **Keep medical records.** Visit 精神心理科 or 心身医学科 (psychosomatic medicine) and tell the doctor honestly about your sleep, appetite, physical symptoms, and how long they have lasted. Diagnoses and medical records can support leave and treatment arrangements. They do not automatically prove that the employer caused all the harm.
+- **Immediate Withdrawal from the Conflict Setting.** Send: “I am feeling physically unwell and request that we pause this conversation. I will follow the company's leave procedures and communicate in writing afterward.” Go somewhere quiet and safe. If you are being humiliated face-to-face and your heart is racing or your hands are shaking, get up, go to the restroom, run cold water over your wrists, and walk downstairs for 10 minutes to physically interrupt the source of distress. If you cannot cope, use sick leave or annual leave to disconnect and rest for one to three days.
+- **Sleep Protection.** Turn off nonessential work notifications, keep a fixed waking time, do not use alcohol to induce sleep, and do not increase medication doses yourself. If, for three consecutive days, you take more than an hour to fall asleep, wake too early, or wake in fright during the night, book an outpatient appointment with 精神心理科 (psychiatry and psychological medicine) or 睡眠医学科 (sleep medicine). Turn off work app pop-ups one hour before bed and charge your phone out of reach.
+- **External Verification Within 24 Hours.** Show a trusted person outside the company or a professional the exact words, tasks, and standards. Ask: “Is this requirement clear? What facts support this assessment?” Closed teams can easily create a distorted consensus. An outside reference point helps recalibrate your self-perception.
+- **Distinguishing Judgments from Facts.** Draw two columns on paper. On the left, write what a particular person at a particular company says about you. On the right, write objective facts that remain true outside that company: your educational background, problems you have solved independently, skills you possess, and family and friends who care about you. “This report contains three errors” does not imply “I have no value.” An employment contract is simply a commercial agreement exchanging work for monthly pay. One company's probation label has no authority to define your entire life.
+- **Preservation of Medical Records.** Visit 精神心理科 or 心身医学科 (psychosomatic medicine) and tell the doctor honestly about your sleep, appetite, physical symptoms, and how long they have lasted. Diagnoses and medical records can support leave and treatment arrangements. They do not automatically prove that the employer caused all the harm.
 
-## VI. Resignation and Changing Jobs: Use Red Lines to Limit Harm
+## VI. Resignation Decisions and Loss Control
 
 Asserting your rights is about protecting yourself. Do not sacrifice your physical and mental health just to prove a point.
 
-### 1. Measurable Red Lines for Leaving
+### 1. Quantified Red Lines for Loss Control
 
 **Immediate safety red lines: If any one applies, immediately begin getting out to protect your life and safety:**
 
@@ -399,7 +436,7 @@ Asserting your rights is about protecting yourself. Do not sacrifice your physic
 
 These are self-management milestones, not medical diagnoses or findings of illegality. Once triggered, the recommendation is to complete an external consultation, cash flow calculation, and job search plan within seven days. Review progress after two weeks. Do not give “I will put up with it a little longer” an unlimited deadline.
 
-### 2. When to Be Cautious About Resigning Without Another Job
+### 2. Circumstances Requiring Caution Before Resigning Without Another Position
 
 If you have not reached the health red lines, the following situations favor staying steady, preserving evidence, looking for another job while employed, and waiting for the company's next move:
 
@@ -413,7 +450,7 @@ If you have not reached the health red lines, the following situations favor sta
 
 If your health or life is already threatened, prioritize medical care, lawful leave, and leaving the dangerous environment. Address income and disputes afterward.
 
-### 3. Checklist for an Orderly Departure
+### 3. Departure Procedure Checklist
 
 1. **Determine the termination route.** Ordinary voluntary resignation requires 30 days' written notice; during probation, three days' notice. Once notice has been lawfully served, its effectiveness generally does not depend on company approval. Keep proof of acknowledgment, email delivery, or postal service.
 2. **Check the employment separation certificate.** Under Article 50 of 《劳动合同法》 and Article 24 of 《实施条例》, the certificate may state only four things: the employment contract term, termination or expiry date, position, and length of service with the employer. It must not include negative evaluations such as “failed the appraisal,” “unable to perform the job,” or “misconduct.” Check the content and official seal immediately upon receipt. If the content is unlawful, refuse acceptance on the spot and request a replacement in writing. If refusal to issue the certificate prevents you from joining a new employer, complain to 劳动监察 and seek lost wages through arbitration. Do not agree to the certificate being withheld indefinitely because “there is still a dispute.”

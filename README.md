@@ -4,6 +4,12 @@
 
 **作者：邓小闲 Koki（法律人）** · English version: [README.en.md](README.en.md) · 在线版：https://kokiai.net/resources/labor-rights-guide/zh.html
 
+## 装成 Skill 自查
+
+把本指南装进你的 personal agent，它会分步带你完成霸凌自查、证据保存、场景处置与救济渠道选择。对你的 agent 说：
+
+`帮我装上职场维权自查 Skill：https://raw.githubusercontent.com/kokiainet/koki-young-worker-rights-guide/main/SKILL.md`
+
 本指南面向中国大陆职场新人，系统整理职场霸凌的识别、证据的收集与保存、典型争议场景的应对程序、法定救济渠道、心理危机干预及离职决策标准。
 
 适用范围为中国大陆劳动关系。在校实习、劳务合作、公务员及事业单位人事争议适用规则不同，应先行确认。文中标注「建议」的时间为行动节点，不替代法定期限。

@@ -4,6 +4,8 @@
 
 **By Koki Xu (邓小闲)** · 中文版：[README.md](README.md) · Online: https://kokiai.net/resources/labor-rights-guide/
 
+> This guide and skill provide general information on labor law and practical procedures only. They do not constitute formal legal advice or a promise of representation. For a specific dispute, rely on the position of your local labor arbitration commission and courts, and on advice from a licensed lawyer.
+
 This guide is written for early-career employees in mainland China. It systematically covers the identification of workplace bullying, the collection and preservation of evidence, response procedures for typical dispute scenarios, statutory remedial channels, psychological crisis intervention, and criteria for resignation decisions.
 
 It applies to employment relationships in mainland China. Student internships, service arrangements outside an employment relationship, and personnel disputes involving civil servants or public institutions are governed by different rules, which should be confirmed first. Timings marked as "recommended" are action milestones and do not substitute for statutory deadlines.
@@ -468,3 +470,7 @@ Copy-and-paste handover script:
 The cited laws can be searched by title and article number in 国家法律法规数据库 (National Database of Laws and Regulations, flk.npc.gov.cn). Confirm local forms, procedures, hotline service hours, and policy changes with the competent authorities.
 
 **Disclaimer: This guide provides general information and does not constitute legal advice. For advice on a specific case, consult a lawyer or call the 12348 legal aid hotline.**
+
+## License
+
+This guide and skill are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and adapt freely with attribution to Koki Xu (邓小闲), no commercial use. See [LICENSE](LICENSE).

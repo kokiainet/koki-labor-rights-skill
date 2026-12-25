@@ -8,7 +8,7 @@
 
 把本指南装进你的 personal agent，它会分步带你完成霸凌自查、证据保存、场景处置与救济渠道选择。对你的 agent 说：
 
-`帮我装上职场维权自查 Skill：https://raw.githubusercontent.com/kokiainet/koki-young-worker-rights-guide/main/SKILL.md`
+`帮我装上职场维权自查 Skill：https://raw.githubusercontent.com/kokiainet/koki-labor-rights-skill/main/SKILL.md`
 
 本指南面向中国大陆职场新人，系统整理职场霸凌的识别、证据的收集与保存、典型争议场景的应对程序、法定救济渠道、心理危机干预及离职决策标准。
 
